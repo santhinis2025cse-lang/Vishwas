@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets — NEVER commit these
+.env
+*.json.key
+serviceAccount.json
+firebase-key.json
+*-service-account.json
+google-credentials.json
+
+# Playwright browser binaries
+.playwright/
+
+# Puppeteer browser cache
+.local-chromium/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artefacts
+dist/
+build/
